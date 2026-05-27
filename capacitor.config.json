@@ -1,0 +1,6 @@
+{
+  "appId": "com.xinqingriji.app",
+  "appName": "心晴日记",
+  "webDir": "dist",
+  "bundledWebRuntime": false
+}
